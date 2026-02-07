@@ -1,0 +1,8 @@
+gymnasium
+imageio-ffmpeg
+matplotlib
+moviepy
+numpy
+pygame
+torch
+pyyaml
